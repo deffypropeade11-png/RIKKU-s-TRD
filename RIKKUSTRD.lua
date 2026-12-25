@@ -64,7 +64,7 @@ button(gui, "♡ Menu", function()
 	if not open then
 		task.delay(0.25, function() if not open then window.Visible = false end end)
 	end
-end, {Size = UDim2.fromOffset(96,36), Position = UDim2.new(0,10,0.1,0), BackgroundColor3 = PINK})
+end, {Size = UDim2.fromOffset(96,36), Position = UDim2.new(0.5,-48,0,60), BackgroundColor3 = PINK, ZIndex = 10})
 
 local toastLabel = make("TextLabel", {AnchorPoint = Vector2.new(0.5,0), Position = UDim2.new(0.5,0,0,-90),
 	Size = UDim2.fromOffset(300,44), BackgroundColor3 = LILAC, TextColor3 = WHITE,
